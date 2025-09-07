@@ -1,0 +1,15 @@
+<oj-module>
+  <oj-form-layout class="oj-sm-padding-4x">
+    <h2>Register</h2>
+    <oj-input-text placeholder="Username" value="{{registerData.username}}"></oj-input-text>
+    <oj-input-text placeholder="Email" value="{{registerData.email}}"></oj-input-text>
+    <oj-input-password placeholder="Password" value="{{registerData.password}}"></oj-input-password>
+    <oj-button on-oj-action="[[register]]">Register</oj-button>
+    <div class="oj-sm-margin-top-2">
+      <span>Already have an account? </span>
+      <oj-button on-oj-action="[[showLogin]]" kind="tertiary">Login</oj-button>
+    </div>
+    <div data-bind="text: registerError" style="color:red; margin-top:10px;"></div>
+    <div data-bind="text: registerSuccess" style="color:green; margin-top:10px;"></div>
+  </oj-form-layout>
+</oj-module>

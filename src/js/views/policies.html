@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Available Products</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="oj-hybrid-padding">
+    <h2>Available Products</h2>
+
+    <!-- ko foreach: products -->
+    <div class="product-wrapper">
+      <oj-card class="product-card">
+        <div slot="title">
+          <h3 data-bind="text: name"></h3>
+        </div>
+        <div slot="body">
+          <p><b>Code:</b> <span data-bind="text: code"></span></p>
+          <p data-bind="text: description"></p>
+          <p><b>Min Sum:</b> <span data-bind="text: minSumAssured"></span></p>
+          <p><b>Max Sum:</b> <span data-bind="text: maxSumAssured"></span></p>
+        </div>
+        <div slot="footer" class="oj-flex oj-sm-justify-content-space-around">
+  <oj-button class="buy-btn" on-oj-action="[[function(){ $parent.buyProduct($data) }]]">
+    Buy
+  </oj-button>
+  <oj-button class="bookmark-btn" on-oj-action="[[function(){ $parent.bookmarkProduct($data) }]]">
+    Bookmark
+  </oj-button>
+</div>
+      </oj-card>
+    </div>
+    <!-- /ko -->
+
+  </div>
+</body>
+</html>

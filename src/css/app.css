@@ -1,0 +1,103 @@
+/*
+    Document   : override
+    Created on : <date>
+    Author     : <author>
+    Description:
+        This is where any of your application specific styles should be included
+*/
+
+.send-off-screen {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.demo-oracle-icon {
+  width:137px;
+  height:18px;
+  content:url("images/oracle_logo.svg")
+}
+
+html:not([dir="rtl"]) .demo-oracle-icon {
+  padding-right:4px
+}
+
+html[dir="rtl"] .demo-oracle-icon {
+  padding-left:4px
+}
+
+.demo-oracle-icon:before {
+  display:inline
+}
+
+.demo-appheader-avatar {
+  width:24px;
+  height:24px
+}
+
+.demo-appheader-avatar:before {
+  content:url("images/avatar_24px.png")
+}
+@media (-webkit-min-device-pixel-ratio: 1.5), (min-resolution: 144dpi), (min-resolution: 1.5dppx) {
+  .demo-appheader-avatar:before {
+      content:url("images/avatar_24px_2x.png");
+      -webkit-transform:translate(-25%, -25%) scale(0.5);
+      transform:translate(-25%, -25%) scale(0.5)
+  }
+}
+.product-wrapper {
+  border: 1px solid #d9d9d9;      /* neat border */
+  border-radius: 10px;            /* rounded corners */
+  margin: 15px 0;                 /* spacing between products */
+  padding: 12px;                  /* spacing inside wrapper */
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08); /* soft shadow */
+ background-image: linear-gradient(135deg, #750d57, #f3b4ed, #e9e6ea);
+            /* clean card background */
+}
+
+.product-wrapper:hover {
+  border-color: #4a90e2;          /* highlight on hover */
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  transition: all 0.2s ease-in-out;
+}
+
+.product-card {
+  width: 100%;                    /* full row width */
+}
+.buy-btn {
+  color: red;
+  background-color: white;
+  border: 1px solid red;
+  border-radius: 5px;
+  padding: 8px 16px;
+  transition: all 0.3s;
+}
+
+.buy-btn:hover {
+  background-color: rgb(111, 205, 229);
+  color: white;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.bookmark-btn {
+  color: red;
+  background-color: white;
+  border: 1px solid red;
+  border-radius: 5px;
+  padding: 8px 16px;
+  transition: all 0.3s;
+}
+
+.bookmark-btn:hover {
+  background-color:rgb(111, 205, 229);
+  color: white;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+
+
